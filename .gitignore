@@ -1,0 +1,29 @@
+# MPLAB X
+build/
+dist/
+debug/
+nbproject/private/
+*.o
+*.p1
+*.d
+*.pre
+*.sdb
+*.cmf
+*.elf
+*.map
+*.lst
+*.sym
+*.rlf
+*.cof
+
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+
+# Varios
+*.bak
+*.tmp
+~$*
+Thumbs.db
